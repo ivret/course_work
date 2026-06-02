@@ -1,0 +1,3 @@
+D:\qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\cyrsach.dir/objects.a
+D:\qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\cyrsach.dir/objects.a @CMakeFiles\cyrsach.dir\objects1.rsp
+D:\qt\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\cyrsach.dir/objects.a -Wl,--no-whole-archive -o cyrsach.exe -Wl,--out-implib,libcyrsach.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\cyrsach.dir\linkLibs.rsp
