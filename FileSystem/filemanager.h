@@ -1,8 +1,6 @@
 #ifndef FILEMANAGER_H
 #define FILEMANAGER_H
 
-#pragma once
-
 #include <QGraphicsScene>
 
 class FileManager
